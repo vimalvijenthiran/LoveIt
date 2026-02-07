@@ -1,0 +1,28 @@
+/* Tailwind v4 uses a single import */
+@import "tailwindcss";
+
+/* Explicitly reference utilities for @apply */
+@reference utilities;
+
+@layer base {
+  body {
+    @apply bg-rose-50 text-rose-950 antialiased font-sans;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-rose-50;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-rose-300 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-rose-400;
+}
